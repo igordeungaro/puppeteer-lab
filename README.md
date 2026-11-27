@@ -76,3 +76,12 @@ console.log('The title of this blog post is "%s".', fullTitle);
 
 await browser.close();
 ```
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Apache License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/puppeteer/puppeteer
